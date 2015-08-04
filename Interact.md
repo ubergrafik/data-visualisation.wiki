@@ -12,7 +12,7 @@ Gravity simulation in force layout is not designed to simulate physical gravity,
 Friction in D3 force layout does not represent a standard physical coefficient of friction, but it is rather implemented as a velocity decay. At each tick of the simulation particle, velocity is scaled down by a specified friction. Thus a value of 1 corresponds to a frictionless environment while a value of 0 freezes all particles in place since they lose their velocity immediately. Values outside the range of [0, 1] are not recommended since they might destabilize the layout.
 
 #Practice
-<a href="http://bl.ocks.org/ubergrafik/raw/18eaacfdb0206661fc90">Gravity and charge (based on the d3-cookbook example)</a><br>
+<a href="http://bl.ocks.org/ubergrafik/18eaacfdb0206661fc90">Gravity and charge (based on the d3-cookbook example)</a><br>
 
 #Examples
 ##From d3 cookbook by Nick Zhu
