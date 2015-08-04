@@ -13,12 +13,12 @@ Later you will turn to existing data sets. Much later you will scrape websites t
 
 <table style="width:100%">
   <tr>
-    <th>From iphone</th>
-    <th><a href="http://petewarden.github.io/iPhoneTracker/">http://petewarden.github.io/iPhoneTracker/</a></th>		
+    <td>From iphone</td>
+    <td><a href="http://petewarden.github.io/iPhoneTracker/">http://petewarden.github.io/iPhoneTracker/</a></td>		
   </tr>
   <tr>
-    <td>Jill</td>
-    <td>Smith</td>
+    <td>More from iphone</td>
+    <td><a href="http://www.iphonebackupextractor.com/blog/2011/apr/23/how-view-iphone-location-data-using-google-earth/">http://www.iphonebackupextractor.com/blog/2011/apr/23/how-view-iphone-location-data-using-google-earth/</a></td>
   </tr>
   <tr>
     <td>Eve</td>
