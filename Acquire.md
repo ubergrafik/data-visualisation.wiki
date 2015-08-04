@@ -20,18 +20,11 @@ Later you will turn to existing data sets. Much later you will scrape websites t
     <td>More from iphone</td>
     <td><a href="http://www.iphonebackupextractor.com/blog/2011/apr/23/how-view-iphone-location-data-using-google-earth/">http://www.iphonebackupextractor.com/blog/2011/apr/23/how-view-iphone-location-data-using-google-earth/</a></td>
   </tr>
-  <tr>
-    <td>Eve</td>
-    <td>Jackson</td>
-  </tr>
+
   
 </table>
-<table>
-<tr valign="top">
-    <td width="25%">From iphone<br><a href="http://petewarden.github.io/iPhoneTracker/">http://petewarden.github.io/iPhoneTracker/</a></td>
-    <td width="75%">More from iphone<br><a href="http://www.iphonebackupextractor.com/blog/2011/apr/23/how-view-iphone-location-data-using-google-earth/">http://www.iphonebackupextractor.com/blog/2011/apr/23/how-view-iphone-location-data-using-google-earth/</a></td>
-  </tr>
-</table>
+
+
 
 http://blog.visual.ly/data-sources/
 
