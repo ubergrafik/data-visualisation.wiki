@@ -16,10 +16,16 @@ Later you will turn to existing data sets. Much later you will scrape websites t
 http://blog.visual.ly/data-sources/
 
 
+
+
 ###Data cleaning
-http://code.google.com/p/google-refine/ - http://www.giombetti.com/2014/02/16/using-openrefine-to-gain-insights-into-cluster-clean-and-enrich-messy-data/
-http://www.dataladder.com/data-cleansing-tools.html
-http://vis.stanford.edu/wrangler/
+<a href="http://code.google.com/p/google-refine/">http://code.google.com/p/google-refine/</a>
+<a href="http://www.giombetti.com/2014/02/16/using-openrefine-to-gain-insights-into-cluster-clean-and-enrich-messy-data/">http://www.giombetti.com/2014/02/16/using-openrefine-to-gain-insights-into-cluster-clean-and-enrich-messy-data/</a>
+<a href="http://www.dataladder.com/data-cleansing-tools.html">http://www.dataladder.com/data-cleansing-tools.html</a>
+<a href="http://vis.stanford.edu/wrangler/">http://vis.stanford.edu/wrangler/</a>
+
+
+
 
 regular expressions
 http://www.regular-expressions.info/
