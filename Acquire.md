@@ -1,7 +1,5 @@
 ###Theory
 Obtain the data, whether from a file on a disk or a source over a network.
-In DashingD3js.com you will start by manually generating data for the beginning.
-Later you will turn to existing data sets. Much later you will scrape websites to get interesting unstructured data sets. (from )
 
 
 ###Practice
