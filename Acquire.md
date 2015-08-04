@@ -10,22 +10,9 @@ Later you will turn to existing data sets. Much later you will scrape websites t
 
 ###Data sources
 ####iPhone
-
-<table style="width:100%">
-  <tr>
-    <td>From iphone</td>
-    <td><a href="http://petewarden.github.io/iPhoneTracker/">http://petewarden.github.io/iPhoneTracker/</a></td>		
-  </tr>
-  <tr>
-    <td>More from iphone</td>
-    <td><a href="http://www.iphonebackupextractor.com/blog/2011/apr/23/how-view-iphone-location-data-using-google-earth/">http://www.iphonebackupextractor.com/blog/2011/apr/23/how-view-iphone-location-data-using-google-earth/</a></td>
-  </tr>
-
-  
-</table>
-
-
-
+<a href="http://petewarden.github.io/iPhoneTracker/">http://petewarden.github.io/iPhoneTracker/</a></td>		
+<a href="http://www.iphonebackupextractor.com/blog/2011/apr/23/how-view-iphone-location-data-using-google-earth/">http://www.iphonebackupextractor.com/blog/2011/apr/23/how-view-iphone-location-data-using-google-earth/</a>
+####others...
 http://blog.visual.ly/data-sources/
 
 
