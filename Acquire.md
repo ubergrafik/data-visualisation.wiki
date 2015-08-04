@@ -9,12 +9,16 @@ Later you will turn to existing data sets. Much later you will scrape websites t
 ###Examples
 
 ###Data sources
+<table>
+<td>
+</td>
+</table>
 From iphone - http://petewarden.github.io/iPhoneTracker/
 http://www.iphonebackupextractor.com/blog/2011/apr/23/how-view-iphone-location-data-using-google-earth/
 http://blog.visual.ly/data-sources/
 
 
-Data cleaning
+###Data cleaning
 http://code.google.com/p/google-refine/ - http://www.giombetti.com/2014/02/16/using-openrefine-to-gain-insights-into-cluster-clean-and-enrich-messy-data/
 http://www.dataladder.com/data-cleansing-tools.html
 http://vis.stanford.edu/wrangler/
