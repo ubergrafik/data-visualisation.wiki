@@ -12,8 +12,8 @@ Later you will turn to existing data sets. Much later you will scrape websites t
 ####iPhone
 <table>
 <tr valign="top">
-    <td width="25%">From iphone<br><a href="http://petewarden.github.io/iPhoneTracker/"></a></td>
-    <td width="75%">More from iphone<br><a href="http://www.iphonebackupextractor.com/blog/2011/apr/23/how-view-iphone-location-data-using-google-earth/"></a></td>
+    <td width="25%">From iphone<br><a href="http://petewarden.github.io/iPhoneTracker/">From iphone</a></td>
+    <td width="75%">More from iphone<br><a href="http://www.iphonebackupextractor.com/blog/2011/apr/23/how-view-iphone-location-data-using-google-earth/">More from iphone</a></td>
   </tr>
 </table>
 
