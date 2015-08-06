@@ -38,3 +38,6 @@ http://techslides.com/demos/d3/dragdrop-geo-game.html
 https://news.ycombinator.com/item?id=3505730
 http://color.method.ac/
 http://www.redblobgames.com/grids/hexagons/
+
+
+http://visual.ly/so-you-want-make-infographic
