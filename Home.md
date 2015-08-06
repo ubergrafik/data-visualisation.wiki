@@ -41,3 +41,5 @@ http://www.redblobgames.com/grids/hexagons/
 
 
 http://visual.ly/so-you-want-make-infographic
+
+##[Examples - including infographics](/ubergrafik/data-visualisation/wiki/examples)
