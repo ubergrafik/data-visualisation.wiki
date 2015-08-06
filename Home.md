@@ -29,3 +29,10 @@ Improve the basic representation to make it clearer and more visually engaging. 
 
 ##[Interact](/ubergrafik/data-visualisation/wiki/Interact)
 Add methods for manipulating the data or controlling what features are visible. This is where D3.js will really make its mark. 
+
+##[Gamification]
+http://vasir.net/blog/game-development/designing-a-browser-based-game-with-d3.js-part-1
+http://techslides.com/demos/d3/dragdrop-geo-game.html
+https://news.ycombinator.com/item?id=3505730
+http://color.method.ac/
+http://www.redblobgames.com/grids/hexagons/
