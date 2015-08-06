@@ -1,0 +1,1 @@
+http://www.malofiejgraphics.com/wp-content/uploads/2014/03/M22-Gold-1.gif
