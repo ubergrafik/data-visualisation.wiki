@@ -1,6 +1,6 @@
 ###Theory
 Obtain the data, whether from a file on a disk or a source over a network.
-
+http://blog.visual.ly/source-code-the-5-rules-of-researching-and-sourcing-infographics/
 
 ###Practice
 
